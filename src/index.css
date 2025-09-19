@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  @property --foo {
+    syntax: "<number>";
+    inherits: true;
+    initial-value: 0;
+  }
+}
